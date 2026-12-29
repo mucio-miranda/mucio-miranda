@@ -22,7 +22,7 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 
 - **[Fantom](https://fantom.website)** (fundador): agência web de sites sob medida e produtos SaaS, com design próprio, código limpo e publicação contínua.
 - **REZZU group** (sócio): agência de marketing para saúde, advocacia e alimentação (REZZU Med, REZZU Jus, REZZU Food). Lidero design, produção e tecnologia, e montei o fluxo de produção de conteúdo com IA da agência.
-- **KOMMUchat** (cofundador): CRM e secretária com IA para clínicas, WhatsApp-first, com agendamento, histórico do paciente e atendimento automático com revisão humana.
+- **[KOMMUchat](https://app.kommuchat.com.br)** (cofundador): CRM e secretária com IA para clínicas, WhatsApp-first, com agendamento, histórico do paciente e atendimento automático com revisão humana.
 
 <br/>
 
@@ -31,7 +31,7 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 | Projeto | O que é | Stack |
 |---|---|---|
 | **[Office](https://github.com/mucio-miranda/office)** | Escritório virtual 3D onde funcionários de IA (Claude Code) atendem as demandas dos clientes: kanban, Mesa de aprovação, entrega automática no Google Drive, gestão mensal por squad e engine de vídeo (timeline JSON → ffmpeg). App desktop para Windows com atualização automática. | TypeScript, React 19, three.js, Fastify, SQLite, Electron, ffmpeg |
-| **KOMMUchat** (repositório privado) | CRM e sistema de IA para clínicas, com agentes que atendem no WhatsApp: agenda própria como fonte da verdade, espelho opcional no Google Agenda e n8n em modo fila. | Next.js, Supabase/Postgres, n8n, Redis, Docker Swarm |
+| **[KOMMUchat](https://app.kommuchat.com.br)** | CRM e sistema de IA para clínicas, com agentes que atendem no WhatsApp: agenda própria como fonte da verdade, espelho opcional no Google Agenda e n8n em modo fila. | Next.js, Supabase/Postgres, n8n, Redis, Docker Swarm |
 | **Pipeline de conteúdo da REZZU** | Skills de produção para a agência: artes compostas em HTML/CSS e renderizadas no Chrome headless, tunning de imagem com IA com o texto travado por cima, edição de vídeo local (Whisper, corte de pausas, legendas sincronizadas) e organização automática do Drive. | Python, Node, Chrome headless, ffmpeg, Whisper, Claude Code |
 | **[MyWindows](https://github.com/mucio-miranda/MyWindows)** | Meu Windows 11 com a minha cara: widgets, ilha e barra de tarefas próprias, com o vidro refratando a tela em tempo real, e um mascote do Claude que conversa por texto e voz. Projeto pessoal. | Rust, Tauri 2, TypeScript, WebGL |
 | **[Med HandsOn](https://github.com/mucio-miranda/Website-Med-HandsOn)** | Site institucional de uma escola médica de ensino prático com pacientes reais. | Next.js, TypeScript |

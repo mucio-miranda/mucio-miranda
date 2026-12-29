@@ -20,9 +20,9 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 
 ## O que eu faço hoje
 
-- **[Fantom](https://github.com/Fantom-Labs)** (fundador): agência web de sites sob medida e produtos SaaS, com design próprio, código limpo e publicação contínua.
+- **[Fantom](https://fantom.website)** (fundador): agência web de sites sob medida e produtos SaaS, com design próprio, código limpo e publicação contínua.
 - **REZZU group** (sócio): agência de marketing para saúde, advocacia e alimentação (REZZU Med, REZZU Jus, REZZU Food). Lidero design, produção e tecnologia, e montei o fluxo de produção de conteúdo com IA da agência.
-- **KOMMUchat** (cofundador): CRM e secretária com IA para clínicas, WhatsApp-first, com agendamento, histórico do paciente e atendimento automático com revisão humana.
+- **[KOMMUchat](https://kommuchat.com.br)** (cofundador): CRM e secretária com IA para clínicas, WhatsApp-first, com agendamento, histórico do paciente e atendimento automático com revisão humana.
 
 <br/>
 
@@ -31,11 +31,12 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 | Projeto | O que é | Stack |
 |---|---|---|
 | **[Office](https://github.com/mucio-miranda/office)** | Escritório virtual 3D onde funcionários de IA (Claude Code) atendem as demandas dos clientes: kanban, Mesa de aprovação, entrega automática no Google Drive, gestão mensal por squad e engine de vídeo (timeline JSON → ffmpeg). App desktop para Windows com atualização automática. | TypeScript, React 19, three.js, Fastify, SQLite, Electron, ffmpeg |
-| **KOMMUchat** | Agentes de IA no WhatsApp integrados ao CRM da clínica: agenda própria como fonte da verdade, espelho opcional no Google Agenda e n8n em modo fila. | Next.js, Supabase/Postgres, n8n, Redis, Docker Swarm |
+| **[KOMMUchat](https://kommuchat.com.br)** | Agentes de IA no WhatsApp integrados ao CRM da clínica: agenda própria como fonte da verdade, espelho opcional no Google Agenda e n8n em modo fila. | Next.js, Supabase/Postgres, n8n, Redis, Docker Swarm |
 | **Pipeline de conteúdo da REZZU** | Skills de produção para a agência: artes compostas em HTML/CSS e renderizadas no Chrome headless, tunning de imagem com IA com o texto travado por cima, edição de vídeo local (Whisper, corte de pausas, legendas sincronizadas) e organização automática do Drive. | Python, Node, Chrome headless, ffmpeg, Whisper, Claude Code |
+| **[MyWindows](https://github.com/mucio-miranda/MyWindows)** | Meu Windows 11 com a minha cara: widgets, ilha e barra de tarefas próprias, com o vidro refratando a tela em tempo real, e um mascote do Claude que conversa por texto e voz. Projeto pessoal. | Rust, Tauri 2, TypeScript, WebGL |
 | **[Med HandsOn](https://github.com/mucio-miranda/Website-Med-HandsOn)** | Site institucional de uma escola médica de ensino prático com pacientes reais. | Next.js, TypeScript |
 | **[Dr. Alex Laurentino](https://github.com/mucio-miranda/site-alex-laurentino)** | Landing page de advogado criminalista com scroll animado, SEO técnico e domínio próprio. | HTML, CSS, GSAP, Netlify |
-| **[Trattoria Alesa](https://github.com/mucio-miranda/Website-Trattoria-Alesa)** · **[Dr. Deoclides](https://github.com/mucio-miranda/website-dr.deoclides)** | Sites institucionais para restaurante e neurologista. | Next.js, TypeScript |
+| **[Trattoria Alesa](https://github.com/mucio-miranda/Website-Trattoria-Alesa)** | Site institucional de restaurante. | Next.js, TypeScript |
 
 <br/>
 
@@ -77,6 +78,8 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 
 **Design e publicação**
@@ -94,8 +97,8 @@ Meu foco atual é **IA aplicada à operação**: agentes que atendem clientes no
 
 ## GitHub
 
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=mucio-miranda&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="165"/>
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=mucio-miranda&layout=compact&hide_border=true&theme=tokyonight" height="165"/>
+<img src="cards/atividade.svg" alt="Atividade no GitHub no último ano" width="48%"/>
+<img src="cards/linguagens.svg" alt="Linguagens mais usadas" width="48%"/>
 
 <img src="https://github-readme-streak-stats-eight.vercel.app/?user=mucio-miranda&hide_border=true&theme=tokyonight" height="165"/>
 
